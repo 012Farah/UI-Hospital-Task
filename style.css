@@ -1,0 +1,310 @@
+.nav-bar{
+    position: fixed;
+    top: 0;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 10px 20px ;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 0px 0px 30px 30px;
+    display: flex;
+    justify-content: center;
+    left: 450px;
+    overflow: hidden;
+    
+    
+    
+}
+ .backgroound-color img{
+    width: 100%;
+}
+
+.mid{
+    display: flex;
+    
+
+}
+
+.mid li {
+    list-style: none;
+    text-decoration: none;
+    
+}
+
+.mid li a{
+    text-decoration: none;
+    color: rgb(99, 30, 136);;
+    margin: 10px;
+    text-align: center;
+    font-size: x-large;
+    margin-top: 40px;
+   
+}
+
+.nav-left{
+    margin: 30px;
+}
+
+.nav-left .btn2{
+    background-color: white;
+    border-radius: 0;
+    color: rgb(99, 30, 136);
+    padding:10px 20px;
+    border-radius: 20px;
+    border: 0;
+}
+
+.nav-left .btn1{
+    background-color: rgb(99, 30, 136);
+    border-radius: 20px;
+    color: white;
+    padding:10px 20px;
+    border: 0;
+}
+
+
+.body1{
+    display: flex;
+    position: absolute;
+    top: 150px;
+    left: 350px;
+    height: 30vh;
+
+} 
+
+.drimg img{
+   height: 80vh;
+}
+
+.box1 input{
+    border: 0;
+    border-bottom:  2px solid rgb(99, 30, 136);
+}
+
+
+.third{
+    width: 80%;
+}
+ 
+
+
+
+.sky img{
+    position: relative;
+    bottom: 90px;
+    width: 100%;
+  
+    
+    
+    
+}
+.card-form{
+background-color: #fff;
+height: 210px;
+width: 98%;
+position: relative;
+left: 5px;
+right: 5px;
+bottom: 20px;
+border-radius: 20px;
+text-align: center;
+
+
+}
+
+.card-form .box1 input{
+    text-align: end;
+    margin: 25px;
+}
+
+.divform p{
+    color:white;
+    text-align: center;
+    position: relative;
+    bottom: 10px;
+}
+.divform{
+    background-color: rgb(99, 30, 136);
+    border-radius: 20px;
+    height: 250px;
+    width: 500px;
+    position: relative;
+    top: 160px;
+    left: 80px;
+}
+
+.box1 .form-btn{
+    background-color: rgb(99, 30, 136);
+    border-radius: 20px;
+    color: white;
+    padding:10px 20px;
+    border: 0;
+    position: relative;
+    top: 60px;
+    height: 40px;
+    width: 120px;
+   
+
+    
+}
+
+.box2{
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.g1 ,.g2 ,.g3{
+    border-radius: 20px;
+    padding: 50px;
+    margin: 40px;
+    box-shadow: 0 0px 5px 0 rgba(0,0,0,0.2);
+    width: 200px;
+
+}
+.g1 img ,.g2 img ,.g3 img{
+    padding-left: 50px;
+   
+}
+.g1 h1 ,.g2 h1 ,.g3 h1{
+    color: rgb(99, 30, 136);
+    text-align: center;
+}
+.g1 h3,.g2 h3,.g3 h3{
+    color: rgb(88, 87, 87);
+    text-align: center;
+   
+    
+}
+
+.text1{
+    text-align: center;
+    color: rgb(6, 6, 43);
+    padding: 10px;
+}
+
+.words{
+    background-color: rgb(252, 245, 255);
+    width: 100%;
+}
+
+ .text2{
+    display: flex;
+    justify-content: center;
+    margin: 200px;
+    
+}
+
+.text2 h2{
+    text-align: center;
+    position:relative;
+    left: 140px;
+    bottom: 80px;
+}
+
+.hh3 h3{
+    position:relative;
+    direction: rtl;
+    color: rgb(71, 71, 118);
+    padding:  30px;
+
+}
+
+.sec333{
+    background-image: url(background2.png);
+    
+}
+.sec33{
+    display: flex;
+    justify-content: center;
+
+}
+
+
+/* .احجزالان h2{
+    border-radius: 50%;
+    background-color: rgb(99, 30, 136);
+    width: 100px;
+    height: 100px;
+    position: relative;
+    bottom: 80px;
+    border-bottom: 10px solid rgb(134, 128, 128);
+    color: #fff;
+    text-align: center;
+    top: 40px ;
+
+}
+
+ */
+
+
+ @media only screen and (max-width:600px) {
+
+    .nav-bar{
+    position:fixed;
+    left: 278px;
+   
+    }
+    
+    
+
+
+ .backgroound-color img {
+    width: auto ; 
+    }
+
+    .body1{
+        display: flex;
+    }
+    .drimg img {
+        height: 500px;
+        left: 109px;
+        position: relative;
+    }
+    .sky img{
+        width: 415%;
+        position: relative;
+        bottom: 77px;
+    }
+    .backgroound-color img {
+        width: 1240px;
+        margin-bottom: 15px;
+
+ }
+    .divform{
+    top: 550px;
+    left: auto;
+    right: 276px;
+    }
+
+    .ss{
+        position: relative;
+        left: 478px;
+        top: 300px;
+    }
+    
+    .hh3 h3 {
+       position: relative;
+       left: 678px;
+       top:  120px;
+
+    }
+
+    .words {
+        background-color: rgb(226, 179, 245);
+        width: none;
+    }
+
+    .text2 {
+        display: block;
+        left: 270px;
+        position: relative;
+        top: 132px;
+    }
+}
+     
+
+
